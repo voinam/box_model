@@ -1,0 +1,32 @@
+    *{
+        margin: 0;
+        box-sizing: border-box;
+        display: block;
+    
+    }
+
+    .container{
+        margin: 10vh 25vw;
+    }
+
+
+    img {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: none;
+    }
+
+    button{
+
+        background: linear-gradient(to right,#ff7e5f, #feb47b);
+        font-size: 20px;
+        width: 50vw;
+        height: 10vh;
+        padding: 0;
+        margin: 0;
+        
+    }
+    .gradient-btn:hover {
+            background: linear-gradient(to right,#feb47b, #ff7e5f);
+        }
